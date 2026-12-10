@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# data, checkpoints and run outputs (not part of the repository)
+dataset/
+checkpoints/
+result_long_term_forecast.txt
+results/
+
+# local files
+*.pdf
+.DS_Store
+.vscode/
+.idea/
